@@ -40,7 +40,7 @@
   "titel": "5-Zi Landeck",
   "ort": "Landeck",
   "plz": "6500",
-  "kaufpreis": 299000,
+  "kaufpreis": 239000,
   "qm": 94,
   "zimmer": 5,
   "baujahr": 0,
@@ -1024,6 +1024,10 @@
    {
     "d": "2026-11-29",
     "p": 299000
+   },
+   {
+    "d": "2026-11-30",
+    "p": 239000
    }
   ],
   "erstmals_gesehen": "2026-07-13",
@@ -19905,6 +19909,78 @@
   "erstmals_gesehen": "2026-11-29",
   "miete": 0,
   "id": "e5014893766",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "3-Zi Reutte",
+  "ort": "Reutte",
+  "plz": "6600",
+  "kaufpreis": 6600,
+  "qm": 65,
+  "zimmer": 3,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E84A5-453af7f4cde14842b00ffcaf3df3c8dd&w=375&h=210",
+  "quelle": "E-Mail",
+  "pruefen": false,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-11-30",
+    "p": 6600
+   }
+  ],
+  "erstmals_gesehen": "2026-11-30",
+  "miete": 715,
+  "id": "e3960128519",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "2-Zi Fieberbrunn",
+  "ort": "Fieberbrunn",
+  "plz": "6391",
+  "kaufpreis": 6391,
+  "qm": 8,
+  "zimmer": 2,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E3qm0-1796031288-96ed44ccf50d45b6b2f38ba7d8be84a8&w=375&h=210",
+  "quelle": "E-Mail",
+  "pruefen": false,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-11-30",
+    "p": 6391
+   }
+  ],
+  "erstmals_gesehen": "2026-11-30",
+  "miete": 88,
+  "id": "e6917281060",
   "status": "aktiv"
  }
 ]
