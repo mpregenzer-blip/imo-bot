@@ -1056,6 +1056,14 @@
    {
     "d": "2026-12-05",
     "p": 340000
+   },
+   {
+    "d": "2026-12-05",
+    "p": 309000
+   },
+   {
+    "d": "2026-12-05",
+    "p": 340000
    }
   ],
   "erstmals_gesehen": "2026-07-13",
@@ -20575,6 +20583,78 @@
   "erstmals_gesehen": "2026-12-05",
   "miete": 0,
   "id": "e8178676672",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "Neues Objekt",
+  "ort": "",
+  "plz": "",
+  "kaufpreis": 289000,
+  "qm": 0,
+  "zimmer": 1,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "",
+  "quelle": "E-Mail",
+  "pruefen": true,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-05",
+    "p": 289000
+   }
+  ],
+  "erstmals_gesehen": "2026-12-05",
+  "miete": 0,
+  "id": "e8180836007",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "2-Zi Ginzling",
+  "ort": "Ginzling",
+  "plz": "6295",
+  "kaufpreis": 6295,
+  "qm": 69,
+  "zimmer": 2,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0015I00000G7WmO-1794347503-264c94db0b08454d8ad2dbfe800abb86&w=375&h=210",
+  "quelle": "E-Mail",
+  "pruefen": false,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-05",
+    "p": 6295
+   }
+  ],
+  "erstmals_gesehen": "2026-12-05",
+  "miete": 759,
+  "id": "e6453684366",
   "status": "aktiv"
  }
 ]
