@@ -20852,5 +20852,77 @@
   "miete": 253,
   "id": "e8463876366",
   "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "3-Zi Vomp",
+  "ort": "Vomp",
+  "plz": "6134",
+  "kaufpreis": 6134,
+  "qm": 35,
+  "zimmer": 3,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0015I000005zKkr-1796573771-6f3102c1aef74a3589d2ccfc631d1405&w=375&h=210",
+  "quelle": "E-Mail",
+  "pruefen": false,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-08",
+    "p": 6134
+   }
+  ],
+  "erstmals_gesehen": "2026-12-08",
+  "miete": 385,
+  "id": "e4713103478",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "Neues Objekt",
+  "ort": "",
+  "plz": "",
+  "kaufpreis": 229000,
+  "qm": 46,
+  "zimmer": 3,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "",
+  "quelle": "E-Mail",
+  "pruefen": true,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-08",
+    "p": 229000
+   }
+  ],
+  "erstmals_gesehen": "2026-12-08",
+  "miete": 506,
+  "id": "e4863416329",
+  "status": "aktiv"
  }
 ]
