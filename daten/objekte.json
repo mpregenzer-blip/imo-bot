@@ -21160,5 +21160,41 @@
   "miete": 462,
   "id": "e6848722791",
   "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "4-Zi Zirl",
+  "ort": "Zirl",
+  "plz": "6170",
+  "kaufpreis": 359000,
+  "qm": 8,
+  "zimmer": 4,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "",
+  "quelle": "E-Mail",
+  "pruefen": false,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-11",
+    "p": 359000
+   }
+  ],
+  "erstmals_gesehen": "2026-12-11",
+  "miete": 96,
+  "id": "e2960752913",
+  "status": "aktiv"
  }
 ]
