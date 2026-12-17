@@ -40,7 +40,7 @@
   "titel": "5-Zi Landeck",
   "ort": "Landeck",
   "plz": "6500",
-  "kaufpreis": 340000,
+  "kaufpreis": 355000,
   "qm": 94,
   "zimmer": 5,
   "baujahr": 0,
@@ -1124,6 +1124,10 @@
    {
     "d": "2026-12-16",
     "p": 340000
+   },
+   {
+    "d": "2026-12-17",
+    "p": 355000
    }
   ],
   "erstmals_gesehen": "2026-07-13",
@@ -21795,6 +21799,42 @@
   "erstmals_gesehen": "2026-12-16",
   "miete": 1045,
   "id": "e5634913961",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "Neues Objekt",
+  "ort": "",
+  "plz": "",
+  "kaufpreis": 349000,
+  "qm": 3,
+  "zimmer": 3,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "",
+  "quelle": "E-Mail",
+  "pruefen": true,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-17",
+    "p": 349000
+   }
+  ],
+  "erstmals_gesehen": "2026-12-17",
+  "miete": 33,
+  "id": "e8764124591",
   "status": "aktiv"
  }
 ]
