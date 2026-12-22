@@ -1168,6 +1168,14 @@
    {
     "d": "2026-12-22",
     "p": 395000
+   },
+   {
+    "d": "2026-12-22",
+    "p": 299999
+   },
+   {
+    "d": "2026-12-22",
+    "p": 395000
    }
   ],
   "erstmals_gesehen": "2026-07-13",
@@ -22019,6 +22027,78 @@
   "erstmals_gesehen": "2026-12-22",
   "miete": 0,
   "id": "e4035098933",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "Neues Objekt",
+  "ort": "",
+  "plz": "",
+  "kaufpreis": 245381,
+  "qm": 0,
+  "zimmer": 2,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "",
+  "quelle": "E-Mail",
+  "pruefen": true,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-22",
+    "p": 245381
+   }
+  ],
+  "erstmals_gesehen": "2026-12-22",
+  "miete": 0,
+  "id": "e240000008",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "1-Zi Seefeld",
+  "ort": "Seefeld",
+  "plz": "6100",
+  "kaufpreis": 6100,
+  "qm": 25,
+  "zimmer": 1,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E83TM-1797845566-74c2aa40839e4c15bcd90ffcd05688df&w=375&h=210",
+  "quelle": "E-Mail",
+  "pruefen": false,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-22",
+    "p": 6100
+   }
+  ],
+  "erstmals_gesehen": "2026-12-22",
+  "miete": 275,
+  "id": "e6097884606",
   "status": "aktiv"
  }
 ]
