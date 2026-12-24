@@ -22284,5 +22284,41 @@
   "miete": 660,
   "id": "e1054117411",
   "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "3-Zi Kirchbichl",
+  "ort": "Kirchbichl",
+  "plz": "6322",
+  "kaufpreis": 6322,
+  "qm": 29,
+  "zimmer": 3,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0015I00000hvBxg-1798024779-4cdd22ee520f44fc9e7f84c17db4763a&w=375&h=210",
+  "quelle": "E-Mail",
+  "pruefen": false,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-24",
+    "p": 6322
+   }
+  ],
+  "erstmals_gesehen": "2026-12-24",
+  "miete": 319,
+  "id": "e9915244419",
+  "status": "aktiv"
  }
 ]
