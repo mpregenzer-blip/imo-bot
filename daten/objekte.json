@@ -1208,6 +1208,14 @@
    {
     "d": "2026-12-27",
     "p": 370000
+   },
+   {
+    "d": "2026-12-27",
+    "p": 280000
+   },
+   {
+    "d": "2026-12-27",
+    "p": 370000
    }
   ],
   "erstmals_gesehen": "2026-07-13",
@@ -22419,6 +22427,78 @@
   "erstmals_gesehen": "2026-12-27",
   "miete": 836,
   "id": "e5595983087",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "Neues Objekt",
+  "ort": "",
+  "plz": "",
+  "kaufpreis": 349000,
+  "qm": 65,
+  "zimmer": 3,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "",
+  "quelle": "E-Mail",
+  "pruefen": true,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-27",
+    "p": 349000
+   }
+  ],
+  "erstmals_gesehen": "2026-12-27",
+  "miete": 715,
+  "id": "e6452599499",
+  "status": "aktiv"
+ },
+ {
+  "kat": "mitarbeiter",
+  "titel": "2-Zi Imst",
+  "ort": "Imst",
+  "plz": "6460",
+  "kaufpreis": 6460,
+  "qm": 58,
+  "zimmer": 2,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0010J000025vXp3-4c7d8f6b5b8141d4a1461b3bcad69ca3&w=375&h=210",
+  "quelle": "E-Mail",
+  "pruefen": false,
+  "lage": {
+   "arbeitsweg": 60,
+   "dorfleben": 60,
+   "oeffi": 60,
+   "nahversorgung": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-27",
+    "p": 6460
+   }
+  ],
+  "erstmals_gesehen": "2026-12-27",
+  "miete": 696,
+  "betten": 2,
+  "id": "e2293885006",
   "status": "aktiv"
  }
 ]
