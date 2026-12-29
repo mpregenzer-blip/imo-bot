@@ -40,7 +40,7 @@
   "titel": "5-Zi Landeck",
   "ort": "Landeck",
   "plz": "6500",
-  "kaufpreis": 370000,
+  "kaufpreis": 319000,
   "qm": 94,
   "zimmer": 5,
   "baujahr": 0,
@@ -1216,6 +1216,10 @@
    {
     "d": "2026-12-27",
     "p": 370000
+   },
+   {
+    "d": "2026-12-29",
+    "p": 319000
    }
   ],
   "erstmals_gesehen": "2026-07-13",
@@ -22607,6 +22611,42 @@
   "erstmals_gesehen": "2026-12-28",
   "miete": 715,
   "id": "e6293585822",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "2-Zi Ellmau",
+  "ort": "Ellmau",
+  "plz": "6352",
+  "kaufpreis": 6352,
+  "qm": 44,
+  "zimmer": 2,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E83VK-1798531532-6b4fe47a9127453fbf3a64323d7f99df&w=375&h=210",
+  "quelle": "E-Mail",
+  "pruefen": false,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-29",
+    "p": 6352
+   }
+  ],
+  "erstmals_gesehen": "2026-12-29",
+  "miete": 484,
+  "id": "e254957088",
   "status": "aktiv"
  }
 ]
