@@ -40,7 +40,7 @@
   "titel": "5-Zi Landeck",
   "ort": "Landeck",
   "plz": "6500",
-  "kaufpreis": 319000,
+  "kaufpreis": 350000,
   "qm": 94,
   "zimmer": 5,
   "baujahr": 0,
@@ -1220,6 +1220,10 @@
    {
     "d": "2026-12-29",
     "p": 319000
+   },
+   {
+    "d": "2026-12-30",
+    "p": 350000
    }
   ],
   "erstmals_gesehen": "2026-07-13",
