@@ -1224,6 +1224,14 @@
    {
     "d": "2026-12-30",
     "p": 350000
+   },
+   {
+    "d": "2026-12-30",
+    "p": 319000
+   },
+   {
+    "d": "2026-12-30",
+    "p": 350000
    }
   ],
   "erstmals_gesehen": "2026-07-13",
@@ -22651,6 +22659,78 @@
   "erstmals_gesehen": "2026-12-29",
   "miete": 484,
   "id": "e254957088",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "3-Zi Brixlegg",
+  "ort": "Brixlegg",
+  "plz": "6230",
+  "kaufpreis": 6230,
+  "qm": 18,
+  "zimmer": 3,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E8461-1746884847-a6217dde05a14e2aa0fc372445e178a8&w=375&h=210",
+  "quelle": "E-Mail",
+  "pruefen": false,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-30",
+    "p": 6230
+   }
+  ],
+  "erstmals_gesehen": "2026-12-30",
+  "miete": 198,
+  "id": "e9785991887",
+  "status": "aktiv"
+ },
+ {
+  "kat": "vorsorge",
+  "titel": "3-Zi Oberndorf in",
+  "ort": "Oberndorf in",
+  "plz": "6372",
+  "kaufpreis": 6372,
+  "qm": 64,
+  "zimmer": 3,
+  "baujahr": 0,
+  "makler": true,
+  "einheiten": 0,
+  "tage_online": 0,
+  "preissenkung": false,
+  "freizeit": "offen",
+  "link": "",
+  "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0010J00001nuECg-1798644977-93c8bab110f442b393b5b83b5b9624f4&w=375&h=210",
+  "quelle": "E-Mail",
+  "pruefen": false,
+  "lage": {
+   "ruhe": 60,
+   "schule": 60,
+   "nahversorgung": 60,
+   "oeffi": 60,
+   "natur": 60
+  },
+  "hist": [
+   {
+    "d": "2026-12-30",
+    "p": 6372
+   }
+  ],
+  "erstmals_gesehen": "2026-12-30",
+  "miete": 704,
+  "id": "e8824823023",
   "status": "aktiv"
  }
 ]
